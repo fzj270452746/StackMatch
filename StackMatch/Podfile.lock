@@ -1,0 +1,34 @@
+PODS:
+  - AppsFlyerFramework (6.17.9):
+    - AppsFlyerFramework/Main (= 6.17.9)
+  - AppsFlyerFramework/Main (6.17.9)
+  - FloatingPanel (3.2.2)
+  - lottie-ios (4.6.0)
+  - PanModal (1.2.7)
+  - ReachabilitySwift (5.2.4)
+
+DEPENDENCIES:
+  - AppsFlyerFramework
+  - FloatingPanel
+  - lottie-ios
+  - PanModal
+  - ReachabilitySwift
+
+SPEC REPOS:
+  trunk:
+    - AppsFlyerFramework
+    - FloatingPanel
+    - lottie-ios
+    - PanModal
+    - ReachabilitySwift
+
+SPEC CHECKSUMS:
+  AppsFlyerFramework: 4f9a8237d40e9093941aef760cd77d606238aedd
+  FloatingPanel: a02cbf74bfa35229e2ab8361fa2922c01960339e
+  lottie-ios: 8f959969761e9c45d70353667d00af0e5b9cadb3
+  PanModal: 3e16ead1a907fb06f4df3f13492fd00149fa4974
+  ReachabilitySwift: 32793e867593cfc1177f5d16491e3a197d2fccda
+
+PODFILE CHECKSUM: e36ea33fba6d3fb478cb51b24ebe11418af99074
+
+COCOAPODS: 1.16.2

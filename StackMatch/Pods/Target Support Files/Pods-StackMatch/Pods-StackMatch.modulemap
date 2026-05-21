@@ -1,0 +1,6 @@
+framework module Pods_StackMatch {
+  umbrella header "Pods-StackMatch-umbrella.h"
+
+  export *
+  module * { export * }
+}

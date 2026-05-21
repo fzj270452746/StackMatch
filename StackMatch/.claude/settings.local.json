@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcodebuild -project StackMatch.xcodeproj -scheme StackMatch -destination 'platform=iOS Simulator,name=iPhone 16' build)",
+      "Bash(sudo xcode-select *)",
+      "Bash(xcodebuild -project /Users/hades/Desktop/code/待用/小游戏/0501-2/StackMatch/StackMatch.xcodeproj -scheme StackMatch -destination 'platform=iOS Simulator,name=iPhone 16' build)",
+      "Bash(DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild -project /Users/hades/Desktop/code/待用/小游戏/0501-2/StackMatch/StackMatch.xcodeproj -scheme StackMatch -destination 'platform=iOS Simulator,name=iPhone 16' build)",
+      "Bash(DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild -project /Users/hades/Desktop/code/待用/小游戏/0501-2/StackMatch/StackMatch.xcodeproj -scheme StackMatch -destination 'platform=iOS Simulator,name=iPhone 17' build)",
+      "Bash(xcodebuild -project /Users/hades/Desktop/code/待用/小游戏/0501-2/StackMatch/StackMatch.xcodeproj -scheme StackMatch -destination 'platform=iOS Simulator,name=iPhone 17 Pro Max' build)",
+      "Bash(xcode-select -p)",
+      "Read(//Applications/**)",
+      "Bash(DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild -project /Users/hades/Desktop/code/待用/小游戏/0501-2/StackMatch/StackMatch.xcodeproj -scheme StackMatch -destination 'platform=iOS Simulator,name=iPhone 17 Pro Max' build)",
+      "Bash(/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project /Users/hades/Desktop/code/待用/小游戏/0501-2/StackMatch/StackMatch.xcodeproj -scheme StackMatch -destination 'platform=iOS Simulator,name=iPhone 16' build)",
+      "Bash(/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project /Users/hades/Desktop/code/待用/小游戏/0501-2/StackMatch/StackMatch.xcodeproj -scheme StackMatch -destination 'platform=iOS Simulator,name=iPhone 17 Pro' build)"
+    ]
+  }
+}
